@@ -1,0 +1,6 @@
+{
+  "name": "BLACK STORE",
+  "description": "Application mobile moderne de vente et de partage de vêtements (réseau social mode)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
